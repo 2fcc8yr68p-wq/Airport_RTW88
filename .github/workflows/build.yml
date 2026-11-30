@@ -36,8 +36,8 @@ jobs:
         cp source/build/rtw88ctl package/rtw88ctl
         ditto -c -k package rtw88-recovery-build.zip
 
-     name: Upload compiled driver
-     uses: action/upload-artifact@v4
-     with:
-      name: rtw88-recovery-build
-      path: rtw88-recovery-build.zip
+      name: Upload compiled driver
+      uses: action/upload-artifact@v4
+      with:
+        name: rtw88-recovery-build
+        path: rtw88-recovery-build.zip
