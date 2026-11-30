@@ -1,13 +1,14 @@
 name: Build Recovery Driver
 
-on:
-  workflow_dispatch:
+"on":
+ workflow_dispatch:
 
 permissions: 
    contents: read
    
 jobs:
   build:
+    name: Compile rtw88
     runs-on: macos-14
 
    steps:
