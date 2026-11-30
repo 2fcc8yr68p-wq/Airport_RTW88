@@ -6,11 +6,11 @@ name: Build Recovery Driver
 permissions: 
    contents: read
    
-jobs:
-  build:
+jobs: 
+  build: 
     name: Compile rtw88
     runs-on: macos-14
-
+    
    steps:
       name: Checkout driver source
       uses: action/checkout@v4
@@ -22,8 +22,10 @@ jobs:
       
       name: Build driver
       working-directory: source
-      run: |
-        make
+      run: make
+        
+      name: Verify output
+      runs: |
         test -d rtw88.kext
         test -f build/rtw88ctl
 
